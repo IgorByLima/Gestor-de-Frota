@@ -1,0 +1,6 @@
+@ALMV_API_HostAddress = http://localhost:5228
+
+GET {{ALMV_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

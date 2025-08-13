@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\Igor\\Desenvolvimento\\Gestor de Frotas\\AL\u0026MV-BIManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93084C68-0585-4F46-B4B3-FDE0A9D34484}|..\\ALMV_API\\ALMV_API.csproj|c:\\users\\admin\\desktop\\igor\\desenvolvimento\\gestor de frotas\\almv_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93084C68-0585-4F46-B4B3-FDE0A9D34484}|..\\ALMV_API\\ALMV_API.csproj|c:\\users\\admin\\desktop\\igor\\desenvolvimento\\gestor de frotas\\almv_api\\domain\\dto\\usuario\\usuarioatualizardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93084C68-0585-4F46-B4B3-FDE0A9D34484}|..\\ALMV_API\\ALMV_API.csproj|c:\\users\\admin\\desktop\\igor\\desenvolvimento\\gestor de frotas\\almv_api\\domain\\dto\\usuario\\usuarioadicionarvalidatordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioAtualizarDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Igor\\Desenvolvimento\\Gestor de Frotas\\ALMV_API\\Domain\\DTO\\Usuario\\UsuarioAtualizarDTO.cs",
+              "RelativeDocumentMoniker": "..\\ALMV_API\\Domain\\DTO\\Usuario\\UsuarioAtualizarDTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Igor\\Desenvolvimento\\Gestor de Frotas\\ALMV_API\\Domain\\DTO\\Usuario\\UsuarioAtualizarDTO.cs",
+              "RelativeToolTip": "..\\ALMV_API\\Domain\\DTO\\Usuario\\UsuarioAtualizarDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:43:10.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "usuarioAdicionarValidatorDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Igor\\Desenvolvimento\\Gestor de Frotas\\ALMV_API\\Domain\\DTO\\Usuario\\usuarioAdicionarValidatorDTO.cs",
+              "RelativeDocumentMoniker": "..\\ALMV_API\\Domain\\DTO\\Usuario\\usuarioAdicionarValidatorDTO.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Igor\\Desenvolvimento\\Gestor de Frotas\\ALMV_API\\Domain\\DTO\\Usuario\\usuarioAdicionarValidatorDTO.cs",
+              "RelativeToolTip": "..\\ALMV_API\\Domain\\DTO\\Usuario\\usuarioAdicionarValidatorDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T18:41:21.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\Igor\\Desenvolvimento\\Gestor de Frotas\\ALMV_API\\Program.cs",
+              "RelativeDocumentMoniker": "..\\ALMV_API\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\Igor\\Desenvolvimento\\Gestor de Frotas\\ALMV_API\\Program.cs",
+              "RelativeToolTip": "..\\ALMV_API\\Program.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAIwKQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T17:01:50.235Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

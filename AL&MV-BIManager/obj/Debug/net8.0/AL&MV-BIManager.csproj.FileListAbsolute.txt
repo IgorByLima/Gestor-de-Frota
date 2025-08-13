@@ -1,0 +1,14 @@
+C:\Users\Admin\Desktop\Igor\Desenvolvimento\Gestor de Frotas\AL&MV-BIManager\bin\Debug\net8.0\AL&MV-BIManager.exe
+C:\Users\Admin\Desktop\Igor\Desenvolvimento\Gestor de Frotas\AL&MV-BIManager\bin\Debug\net8.0\AL&MV-BIManager.deps.json
+C:\Users\Admin\Desktop\Igor\Desenvolvimento\Gestor de Frotas\AL&MV-BIManager\bin\Debug\net8.0\AL&MV-BIManager.runtimeconfig.json
+C:\Users\Admin\Desktop\Igor\Desenvolvimento\Gestor de Frotas\AL&MV-BIManager\bin\Debug\net8.0\AL&MV-BIManager.dll
+C:\Users\Admin\Desktop\Igor\Desenvolvimento\Gestor de Frotas\AL&MV-BIManager\bin\Debug\net8.0\AL&MV-BIManager.pdb
+C:\Users\Admin\Desktop\Igor\Desenvolvimento\Gestor de Frotas\AL&MV-BIManager\obj\Debug\net8.0\AL&MV-BIManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\Igor\Desenvolvimento\Gestor de Frotas\AL&MV-BIManager\obj\Debug\net8.0\AL&MV-BIManager.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\Igor\Desenvolvimento\Gestor de Frotas\AL&MV-BIManager\obj\Debug\net8.0\AL&MV-BIManager.AssemblyInfo.cs
+C:\Users\Admin\Desktop\Igor\Desenvolvimento\Gestor de Frotas\AL&MV-BIManager\obj\Debug\net8.0\AL&MV-BIManager.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\Igor\Desenvolvimento\Gestor de Frotas\AL&MV-BIManager\obj\Debug\net8.0\AL&MV-BIManager.dll
+C:\Users\Admin\Desktop\Igor\Desenvolvimento\Gestor de Frotas\AL&MV-BIManager\obj\Debug\net8.0\refint\AL&MV-BIManager.dll
+C:\Users\Admin\Desktop\Igor\Desenvolvimento\Gestor de Frotas\AL&MV-BIManager\obj\Debug\net8.0\AL&MV-BIManager.pdb
+C:\Users\Admin\Desktop\Igor\Desenvolvimento\Gestor de Frotas\AL&MV-BIManager\obj\Debug\net8.0\AL&MV-BIManager.genruntimeconfig.cache
+C:\Users\Admin\Desktop\Igor\Desenvolvimento\Gestor de Frotas\AL&MV-BIManager\obj\Debug\net8.0\ref\AL&MV-BIManager.dll
